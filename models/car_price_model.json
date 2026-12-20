@@ -1,0 +1,26 @@
+{
+    "model_name": "Linear Regression",
+    "intercept": -327.70283625353187,
+    "coefficients": [
+        0.16501567288312408,
+        0.43711934336436437,
+        -1.0566941952006026e-05,
+        0.6401436077997172,
+        -0.16501567288312438,
+        2.1423911455009965,
+        0.6925161135076332,
+        -1.3022910620288235,
+        -1.5734245751073457
+    ],
+    "feature_names": [
+        "Year",
+        "Present_Price",
+        "Driven_kms",
+        "Owner",
+        "Car_Age",
+        "Fuel_Type_Diesel",
+        "Fuel_Type_Petrol",
+        "Selling_type_Individual",
+        "Transmission_Manual"
+    ]
+}
